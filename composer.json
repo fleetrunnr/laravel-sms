@@ -1,0 +1,40 @@
+{
+    "name": "joinjit/laravel-sms",
+    "description": "SMS notification channels for Laravel.",
+    "keywords": ["infobip", "twilio", "sms", "laravel", "php"],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "JIT International Technologies Inc.",
+            "homepage": "https://joinjit.com"
+        },
+        {
+            "name": "Mansour Wakim",
+            "email": "mansour@joinjit.com"
+        }
+    ],
+    "require": {
+        "php": ">=7",
+        "giggsey/libphonenumber-for-php": "^8.12",
+        "twilio/sdk": "^6.10",
+        "guzzlehttp/guzzle": "^7.0",
+        "infobip/infobip-api-php-client": "^2.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "Joinjit\\LaravelSMS\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Joinjit\\LaravelSMS\\LaravelSMSServiceProvider"
+            ]
+        },
+        "branch-alias": {
+            "dev-master": "1.0-dev"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
