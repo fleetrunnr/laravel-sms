@@ -13,6 +13,12 @@ The package allows you to define custom rules to force sending SMS messages to c
 * Integrated with multiple SMS service providers such as Infobip, Twilio, and more...
 * Define rules based on country code and provider
 
+### Available Providers
+- [x] [Twilio](https://twilio.com)
+- [x] [Infobip](https://infobip.com)
+- [x] [Leblines](https://leblines.com)
+- [x] Log
+
 ## Installation
 
 You may install this package via Composer:

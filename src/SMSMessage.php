@@ -32,11 +32,11 @@ class SMSMessage
     /**
      * Set the SMS Sender ID.
      *
-     * @param String $sender
+     * @param mixed $sender
      *
      * @return $this
      */
-    public function sender(String $sender)
+    public function sender($sender)
     {
         // Only override sender if set.
         if($sender) {
