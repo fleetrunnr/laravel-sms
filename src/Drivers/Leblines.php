@@ -77,7 +77,7 @@ class Leblines implements Driver
      */
     public function getSender(): String
     {
-        return config('sms.drivers.leblines.sender_id') ?: config('sms.defaults.sender');
+        return config('sms.drivers.leblines.sender_id') ?: config('sms.defaults.sender_id');
     }
 
     /**

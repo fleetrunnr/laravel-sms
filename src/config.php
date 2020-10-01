@@ -13,7 +13,7 @@ return [
 
     'defaults' => [
         'driver' => env('SMS_DRIVER', 'log'),
-        'sender' => env('SMS_SENDER', '')
+        'sender_id' => env('SMS_DEFAULT_SENDER', '')
     ],
 
     /*
@@ -24,12 +24,13 @@ return [
     | Define rules to force certain countries to use specific drivers.
     | Countries that don't have rules will use the default driver.
     |
-    | Example: '961' => 'leblines'
-    |
     */
 
     'rules' => [
-         //
+    //      '961' => [
+    //          'driver' => 'leblines',
+    //          'sender_id' => 'Test'
+    //      ]
     ],
 
     /*
