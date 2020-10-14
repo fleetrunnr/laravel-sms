@@ -8,6 +8,7 @@ use Joinjit\LaravelSMS\Contracts\Driver;
 use Joinjit\LaravelSMS\Drivers\Infobip;
 use Joinjit\LaravelSMS\Drivers\Leblines;
 use Joinjit\LaravelSMS\Drivers\Log;
+use Joinjit\LaravelSMS\Drivers\SmsGlobal;
 use Joinjit\LaravelSMS\Drivers\Twilio;
 use Joinjit\LaravelSMS\Exceptions\DriverNotConfiguredException;
 use Joinjit\LaravelSMS\Exceptions\InvalidMessageObject;
@@ -145,6 +146,8 @@ class SMSChannel
                 return new Leblines($config);
             case 'twilio':
                 return new Twilio($config);
+            case 'smsglobal':
+                return new SmsGlobal($config);
             default:
                 return new Log(logger());
         }

@@ -10,13 +10,14 @@ The package allows you to define custom rules to force sending SMS messages to c
 
 * Send SMS messages from Laravel using notification channels
 * Ability to specify a custom Sender ID before sending a message
-* Integrated with multiple SMS service providers such as Infobip, Twilio, and more...
+* Integrated with multiple SMS service providers
 * Define rules based on country code and provider
 
 ### Available Providers
 - [x] [Twilio](https://twilio.com)
 - [x] [Infobip](https://infobip.com)
 - [x] [Leblines](https://leblines.com)
+- [x] [SMSGlobal](https://smsglobal.com)
 - [x] Log
 
 ## Installation

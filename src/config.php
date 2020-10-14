@@ -61,6 +61,12 @@ return [
             'password' => env('LEBLINES_PASSWORD', null),
         ],
 
+        'smsglobal' => [
+            'sender_id' => env('SMSGLOBAL_SENDER_ID', null),
+            'username' => env('SMSGLOBAL_USERNAME', null),
+            'password' => env('SMSGLOBAL_PASSWORD', null),
+        ],
+
         'log' => [
             //
         ],
