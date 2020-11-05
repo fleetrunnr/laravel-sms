@@ -71,6 +71,11 @@ class PhoneNumber
      */
     public function isMobile()
     {
-        return $this->phone ? $this->validator->getNumberType($this->phone) == PhoneNumberType::MOBILE : false;
+        if($this->phone) {
+            $type = $this->validator->getNumberType($this->phone);
+            return $type == PhoneNumberType::MOBILE || $type == PhoneNumberType::FIXED_LINE_OR_MOBILE;
+        }
+
+        return false;
     }
 }
