@@ -61,6 +61,12 @@ return [
             'password' => env('LEBLINES_PASSWORD', null),
         ],
 
+        'proxireach' => [
+            'sender_id' => env('PROXIREACH_SENDER_ID', null),
+            'username' => env('PROXIREACH_USERNAME', null),
+            'password' => env('PROXIREACH_PASSWORD', null),
+        ],
+
         'smsglobal' => [
             'sender_id' => env('SMSGLOBAL_SENDER_ID', null),
             'username' => env('SMSGLOBAL_USERNAME', null),

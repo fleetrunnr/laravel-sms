@@ -17,6 +17,7 @@ The package allows you to define custom rules to force sending SMS messages to c
 - [x] [Twilio](https://twilio.com)
 - [x] [Infobip](https://infobip.com)
 - [x] [Leblines](https://leblines.com)
+- [x] [ProxiReach](https://proxireach.com)
 - [x] [SMSGlobal](https://smsglobal.com)
 - [x] Log
 

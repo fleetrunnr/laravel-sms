@@ -8,6 +8,7 @@ use Joinjit\LaravelSMS\Contracts\Driver;
 use Joinjit\LaravelSMS\Drivers\Infobip;
 use Joinjit\LaravelSMS\Drivers\Leblines;
 use Joinjit\LaravelSMS\Drivers\Log;
+use Joinjit\LaravelSMS\Drivers\ProxiReach;
 use Joinjit\LaravelSMS\Drivers\SmsGlobal;
 use Joinjit\LaravelSMS\Drivers\Twilio;
 use Joinjit\LaravelSMS\Exceptions\DriverNotConfiguredException;
@@ -144,6 +145,8 @@ class SMSChannel
                 return new Infobip($config);
             case 'leblines':
                 return new Leblines($config);
+            case 'proxireach':
+                return new ProxiReach($config);
             case 'twilio':
                 return new Twilio($config);
             case 'smsglobal':
