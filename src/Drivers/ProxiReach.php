@@ -64,9 +64,10 @@ class ProxiReach implements Driver
             $this->params['senderid'] = $from;
             $this->params['message'] = $message;
 
-            $this->client->post('https://www.proxireach.com/bestsmsbulkapi/sendSmsAPI.php', [
-                "json" => $this->params
-            ]);
+            $this->client->post(
+                'https://www.proxireach.com/bestsmsbulkapi/sendSmsAPI.php',
+                $this->params
+            );
         }
 
         return true;
