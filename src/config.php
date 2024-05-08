@@ -48,6 +48,7 @@ return [
             'sender_id' => env('TWILIO_SENDER_ID', null),
             'account_id' => env('TWILIO_ACCOUNT_ID', null),
             'api_token' => env('TWILIO_API_TOKEN', null),
+            'messaging_service_sid' => env('TWILIO_MESSAGING_SERVICE_SID', null),
         ],
 
         'infobip' => [

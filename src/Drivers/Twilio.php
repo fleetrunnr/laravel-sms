@@ -17,6 +17,8 @@ class Twilio implements Driver
      */
     protected $client;
 
+    protected $messagingServiceSid;
+
     /**
      * Create a new driver instance.
      *
@@ -31,6 +33,11 @@ class Twilio implements Driver
         // Check if driver is configured
         if(!array_key_exists('account_id', $config) || !array_key_exists('api_token', $config) || is_null($config['account_id']) || is_null($config['api_token'])) {
             throw new DriverNotConfiguredException();
+        }
+
+        // Check if messaging service is defined
+        if (array_key_exists('messaging_service_sid', $config)) {
+            $this->messagingServiceSid = $config['messaging_service_sid'];
         }
 
         // Initialize the client
@@ -50,11 +57,20 @@ class Twilio implements Driver
     public function sendRequest(String $to, String $from, String $message): bool
     {
         if(!config('sms.mock')) {
-            // Create the message
-            $this->client->messages->create($to, [
-                'from' => $from,
+            // Generate the payload
+            $payload = [
                 'body' => $message
-            ]);
+            ];
+
+            // Check if messaging service SID is specified
+            if ($this->messagingServiceSid) {
+                $payload['messagingServiceSid'] = $this->messagingServiceSid;
+            } else {
+                $payload['from'] = $from;
+            }
+
+            // Create the message
+            $this->client->messages->create($to, $payload);
         }
 
         return true;
