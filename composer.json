@@ -15,7 +15,7 @@
     ],
     "require": {
         "php": ">=8",
-        "giggsey/libphonenumber-for-php": "9.0.7",
+        "giggsey/libphonenumber-for-php": "9.0.17",
         "twilio/sdk": "^6.10",
         "guzzlehttp/guzzle": "^7.3",
         "infobip/infobip-api-php-client": "^2.4"
